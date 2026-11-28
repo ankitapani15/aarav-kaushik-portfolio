@@ -1,0 +1,10 @@
+{
+  "description": "A responsive personal portfolio showcasing a young professional’s background, skills, and projects in a polished dark theme with warm colors and subtle animations.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
