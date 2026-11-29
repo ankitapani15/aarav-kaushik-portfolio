@@ -1,5 +1,5 @@
 import Image from "next/image";
-import ContactForm from "@/components/ContactForm";
+// import ContactForm from "@/components/ContactForm";
 
 const ArrowUpRight = ({ className = "size-4" }: { className?: string }) => (
   <svg aria-hidden="true" className={className} fill="none" viewBox="0 0 24 24">
@@ -75,8 +75,8 @@ const disciplines = [
   ],
   [
     "04",
-    "Visual art",
-    "Pencil sketching and portrait photography as another language for ideas.",
+    "Live Performer",
+    "Trained live singer, musician, keyboardist with a stage experience of over 18 years.",
   ],
 ];
 
@@ -209,8 +209,8 @@ export default function HomePage() {
           </h1>
           <div className="mt-10 flex max-w-xl flex-col gap-7 sm:flex-row sm:items-end sm:justify-between">
             <p className="max-w-sm text-sm font-light leading-7 text-[#9e978b] md:text-base">
-              A young multidisciplinary artist from Berhampur, Odisha, turning
-              melody, movement, and imagination into moments that stay.
+              A creative soul with the heart of a vocalist, the mind of a sound
+              engineer, and the energy of a performer.
             </p>
             <a
               className="group flex size-14 shrink-0 items-center justify-center rounded-full bg-[#b89b63] text-[#12110e] transition duration-300 hover:scale-105 hover:bg-[#d3b777]"
@@ -231,7 +231,7 @@ export default function HomePage() {
               loading="eager"
               priority
               sizes="(max-width: 768px) 90vw, 42vw"
-              src="/images/hero.jpg"
+              src="/images/pose1.jpeg"
               unoptimized
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#12110e]/55 via-transparent to-transparent" />
@@ -252,13 +252,13 @@ export default function HomePage() {
 
       <section className="border-y border-white/8 bg-[#171511] px-5 py-8 md:px-10 xl:px-16">
         <div className="mx-auto flex max-w-[1312px] flex-wrap items-center justify-center gap-x-8 gap-y-3 text-[10px] uppercase tracking-[0.18em] text-[#817a70] md:justify-between">
-          <span>Hindustani vocal</span>
+          <span>Visharad in Hindustani vocal</span>
           <span className="text-[#b89b63]">✦</span>
-          <span>Electronic organ</span>
+          <span>Trinity certified Grade 8 keyboardist</span>
           <span className="text-[#b89b63]">✦</span>
-          <span>Contemporary dance</span>
+          <span>Sound Engineer</span>
           <span className="text-[#b89b63]">✦</span>
-          <span>Fine art</span>
+          <span>Live Musician</span>
         </div>
       </section>
 
@@ -281,7 +281,7 @@ export default function HomePage() {
                 className="object-cover grayscale-[12%]"
                 fill
                 sizes="(max-width: 1024px) 100vw, 38vw"
-                src="/images/portrait.jpg"
+                src="/images/pose5.jpeg"
                 unoptimized
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#12110e]/70 via-transparent to-transparent" />
@@ -598,31 +598,49 @@ export default function HomePage() {
       </section>
 
       <section
-        className="bg-[#d8cdb9] px-5 py-20 text-[#181611] md:px-10 md:py-28 xl:px-16"
+        className="relative overflow-hidden bg-[#d8cdb9] px-5 py-20 text-[#181611] md:px-10 md:py-28 xl:px-16"
         id="contact"
       >
-        <div className="mx-auto grid max-w-[1312px] gap-14 lg:grid-cols-[.9fr_1.1fr] lg:gap-24">
+        <div className="absolute -right-24 -top-24 size-72 rounded-full border border-[#181611]/8" />
+        <div className="absolute -right-10 -top-10 size-44 rounded-full border border-[#181611]/8" />
+
+        <div className="relative mx-auto grid max-w-[1312px] items-center gap-10 lg:grid-cols-[1.15fr_.85fr] lg:gap-20">
           <div>
             <p className="text-[10px] uppercase tracking-[0.22em] text-[#8b713f]">
               06 · Contact
             </p>
-            <h2 className="mt-6 text-5xl font-light leading-[.95] tracking-[-0.06em] md:text-7xl">
+            <h2 className="mt-6 max-w-3xl text-5xl font-light leading-[.95] tracking-[-0.06em] md:text-7xl">
               Let&apos;s make
               <br />
               <span className="font-display italic">something felt.</span>
             </h2>
-            <p className="mt-7 max-w-md text-sm leading-7 text-[#675f54]">
+            <p className="mt-7 max-w-lg text-sm leading-7 text-[#675f54] md:text-base">
               For performances, collaborations, studio work, or a thoughtful
-              hello—write to Aarav. Your message is delivered directly.
+              hello—email Aarav directly.
             </p>
-            <a
-              className="mt-8 inline-flex items-center gap-4 border-b border-[#181611]/30 pb-2 text-sm transition hover:text-[#8b713f]"
-              href="mailto:aaravkdash@gmail.com"
-            >
-              aaravkdash@gmail.com <ArrowUpRight />
-            </a>
           </div>
-          <ContactForm />
+
+          <a
+            className="group relative flex min-h-52 flex-col justify-between overflow-hidden rounded-[1.5rem] border border-[#181611]/15 bg-[#ede5d5]/70 p-7 transition duration-300 hover:-translate-y-1 hover:border-[#8b713f]/50 hover:bg-[#eee6d7] md:p-9"
+            href="mailto:aaravkdash@gmail.com"
+          >
+            <div className="flex items-start justify-between">
+              <span className="text-[10px] uppercase tracking-[0.22em] text-[#8b713f]">
+                Email Aarav
+              </span>
+              <span className="flex size-12 items-center justify-center rounded-full border border-[#181611]/20 transition duration-300 group-hover:rotate-45 group-hover:border-[#8b713f] group-hover:bg-[#8b713f] group-hover:text-[#f4eddf]">
+                <ArrowUpRight className="size-5" />
+              </span>
+            </div>
+            <div>
+              <span className="block text-[10px] uppercase tracking-[0.18em] text-[#817761]">
+                Available for conversations
+              </span>
+              <span className="mt-3 block text-xl font-medium tracking-[-0.03em] sm:text-2xl">
+                aaravkdash@gmail.com
+              </span>
+            </div>
+          </a>
         </div>
       </section>
 
