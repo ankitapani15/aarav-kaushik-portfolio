@@ -5,8 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "node ./scripts/dev.mjs",
-    "build": "next build",
-    "start": "next start",
+    "build": "next build && node ./scripts/copy-static.mjs",
+    "start": "node .next/standalone/server.js",
     "format": "oxfmt"
   },
   "dependencies": {

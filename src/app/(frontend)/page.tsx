@@ -106,25 +106,25 @@ const photos = [
   //   ratio: "aspect-[4/5]",
   // },
   {
-    src: "/images/singing_photo.jpeg",
+    src: "/images/singing_photo.jpg",
     alt: "Aarav Kaushik singing",
     label: "Performance",
     ratio: "aspect-[4/5]",
   },
   {
-    src: "/images/singing_photo2.jpeg",
+    src: "/images/singing_photo2.jpg",
     alt: "Aarav Kaushik singing",
     label: "Performance",
     ratio: "aspect-[4/5]",
   },
   {
-    src: "/images/singing_photo3.jpeg",
+    src: "/images/singing_photo3.jpg",
     alt: "Aarav Kaushik singing",
     label: "Performance",
     ratio: "aspect-[4/5]",
   },
   {
-    src: "/images/singing_photo5.jpeg",
+    src: "/images/singing_photo5.jpg",
     alt: "Aarav Kaushik singing",
     label: "Performance",
     ratio: "aspect-[4/5]",
@@ -134,7 +134,7 @@ const photos = [
 const videos = [
   {
     src: "/images/video1.mp4",
-    poster: "/images/singing_photo6.jpeg",
+    poster: "/images/singing_photo6.jpg",
     title: "Aarav on stage",
     eyebrow: "Performance",
   },
@@ -145,13 +145,13 @@ const videos = [
     href: "https://www.youtube.com/watch?v=qfvEKAYhvCU",
   },
   {
-    src: "/images/singing_photo9.jpeg",
+    src: "/images/singing_photo9.jpg",
     title: "Under the stage lights",
     eyebrow: "Showcase",
     href: "https://www.youtube.com/watch?v=j2OLQC8Cslw",
   },
   {
-    src: "/images/singing_photo8.jpeg",
+    src: "/images/singing_photo8.jpg",
     title: "Keys, rhythm, feeling",
     eyebrow: "Instrumental",
     href: "https://www.youtube.com/watch?v=yi8WGc1QdE0",
@@ -231,7 +231,7 @@ export default function HomePage() {
               loading="eager"
               priority
               sizes="(max-width: 768px) 90vw, 42vw"
-              src="/images/pose1.jpeg"
+              src="/images/pose1.jpg"
               unoptimized
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#12110e]/55 via-transparent to-transparent" />
@@ -281,7 +281,7 @@ export default function HomePage() {
                 className="object-cover grayscale-[12%]"
                 fill
                 sizes="(max-width: 1024px) 100vw, 38vw"
-                src="/images/pose5.jpeg"
+                src="/images/pose5.jpg"
                 unoptimized
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#12110e]/70 via-transparent to-transparent" />
