@@ -56,7 +56,7 @@ export default function BackgroundAudio() {
         autoPlay
         loop
         preload="auto"
-        src="/audio/pashmina.wav"
+        src="/images/pashmina.wav"
       />
       <button
         type="button"
