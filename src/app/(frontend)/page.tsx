@@ -1,4 +1,5 @@
 import Image from "next/image";
+import BackgroundAudio from "@/components/BackgroundAudio";
 // import ContactForm from "@/components/ContactForm";
 
 const ArrowUpRight = ({ className = "size-4" }: { className?: string }) => (
@@ -81,30 +82,6 @@ const disciplines = [
 ];
 
 const photos = [
-  // {
-  //   src: "/images/portrait.jpg",
-  //   alt: "Aarav Kaushik in a portrait",
-  //   label: "Portrait study",
-  //   ratio: "aspect-[4/5]",
-  // },
-  // {
-  //   src: "/images/hero.jpg",
-  //   alt: "Aarav Kaushik on stage",
-  //   label: "Under the lights",
-  //   ratio: "aspect-[4/5]",
-  // },
-  // {
-  //   src: "/images/skills.jpg",
-  //   alt: "Aarav Kaushik at an event",
-  //   label: "Backstage",
-  //   ratio: "aspect-[4/5]",
-  // },
-  // {
-  //   src: "/images/achievement-1.jpg",
-  //   alt: "Aarav Kaushik achievement certificate",
-  //   label: "A milestone",
-  //   ratio: "aspect-[4/5]",
-  // },
   {
     src: "/images/singing_photo.jpg",
     alt: "Aarav Kaushik singing",
@@ -133,34 +110,43 @@ const photos = [
 
 const videos = [
   {
-    src: "/images/video1.mp4",
-    poster: "/images/singing_photo6.jpg",
-    title: "Aarav on stage",
-    eyebrow: "Performance",
+    src: "https://i.ytimg.com/vi/FiroKYld0wU/hqdefault.jpg",
+    title: "Powerhouse Performance",
+    eyebrow: "Live experience",
+    href: "https://youtube.com/shorts/FiroKYld0wU?si=KBzm5KFOz-qEU19T",
   },
   {
-    src: "/images/video-vocal.jpg",
+    src: "https://i.ytimg.com/vi/mXLTaFda2Fo/hqdefault.jpg",
     title: "A voice in motion",
     eyebrow: "Live performance",
-    href: "https://www.youtube.com/watch?v=qfvEKAYhvCU",
+    href: "https://youtu.be/mXLTaFda2Fo?si=U1a7kzv8REYQrP3K",
+  },
+
+  {
+    src: "https://i.ytimg.com/vi/0PV3RvsT4FU/hqdefault.jpg",
+    title: "Performance highlights",
+    eyebrow: "Live show",
+    href: "https://youtu.be/0PV3RvsT4FU?si=qM6_YHdh66uR06Ww&t=238",
   },
   {
-    src: "/images/singing_photo9.jpg",
+    src: "https://i.ytimg.com/vi/ka_9o12Ebzc/hqdefault.jpg",
+    title: "Vocals, Emotion, Stage",
+    eyebrow: "Live performance",
+    href: "https://youtu.be/ka_9o12Ebzc?si=OsEzmJGAlUu6xKRU",
+  },
+  {
+    src: "https://i.ytimg.com/vi/zqgfPQwWejk/hqdefault.jpg",
     title: "Under the stage lights",
     eyebrow: "Showcase",
-    href: "https://www.youtube.com/watch?v=j2OLQC8Cslw",
-  },
-  {
-    src: "/images/singing_photo8.jpg",
-    title: "Keys, rhythm, feeling",
-    eyebrow: "Instrumental",
-    href: "https://www.youtube.com/watch?v=yi8WGc1QdE0",
+    href: "https://youtube.com/shorts/zqgfPQwWejk?si=5uflS46tiFMjZP1D",
   },
 ];
 
 export default function HomePage() {
   return (
     <main className="overflow-hidden bg-[#12110e] text-[#eee8dc]">
+      <BackgroundAudio />
+
       <header className="fixed left-3 right-3 top-3 z-50 mx-auto flex h-14 max-w-[1312px] items-center justify-between rounded-full border border-white/10 bg-[#171511]/80 px-4 shadow-[0_12px_40px_rgba(0,0,0,.28)] backdrop-blur-xl md:left-6 md:right-6 md:top-5 md:h-16 md:px-6">
         <a
           className="font-display text-2xl tracking-[-0.06em]"
@@ -187,7 +173,7 @@ export default function HomePage() {
           className="group flex items-center gap-2 rounded-full border border-[#b89b63]/45 px-3 py-2 text-[9px] uppercase tracking-[0.13em] text-[#d7c7aa] transition hover:border-[#b89b63] hover:bg-[#b89b63] hover:text-[#12110e] md:px-4"
           href="#contact"
         >
-          Let&apos;s create
+          Start a conversation
           <ArrowUpRight className="size-3.5 transition-transform group-hover:rotate-45" />
         </a>
       </header>
@@ -244,9 +230,9 @@ export default function HomePage() {
               Living the stage
             </p>
           </div>
-          <p className="absolute -right-8 top-1/2 hidden rotate-90 text-[9px] uppercase tracking-[0.26em] text-[#5f5a52] lg:block">
-            Berhampur · Odisha · India
-          </p>
+          {/* <p className="absolute -right-8 top-1/2 hidden rotate-90 text-[9px] uppercase tracking-[0.26em] text-[#5f5a52] lg:block">
+            · Odisha · India
+          </p> */}
         </div>
       </section>
 
@@ -286,7 +272,7 @@ export default function HomePage() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#12110e]/70 via-transparent to-transparent" />
               <span className="absolute bottom-5 left-5 text-[9px] uppercase tracking-[0.2em] text-[#d7c7aa]">
-                Artist portrait · Berhampur
+                Artist portrait · Odisha
               </span>
             </div>
             <div>
@@ -301,7 +287,7 @@ export default function HomePage() {
                 </span>
               </h2>
               <div className="mt-7 flex flex-wrap gap-2">
-                {["Vocalist", "Keyboardist", "Performer", "Visual artist"].map(
+                {["Vocalist", "Keyboardist", "Performer", "Musician"].map(
                   (role) => (
                     <span
                       className="rounded-full border border-white/15 px-3 py-1.5 text-[9px] uppercase tracking-[0.14em] text-[#aaa397]"
@@ -319,10 +305,11 @@ export default function HomePage() {
                 keys, and translated into movement on stage.
               </p>
               <p className="mt-4 max-w-2xl text-sm leading-7 text-[#aaa397] md:text-base md:leading-8">
-                A Visharad-trained vocalist and long-time electronic organ
-                player, he works with artists through Imperial X Studios,
-                composing musical leads and creating space for promising
-                performers to experiment, collaborate, and be heard.
+                A Visharad trained vocalist and a long time Trinity certified
+                grade 8 Keyboardist, he works as a sound engineer, musician,
+                through Z-trakz Studios and imperialX Studios composing Music
+                leads and creating space for promising performances to
+                experiment, collaborate, and be heard.
               </p>
               <div className="mt-9 flex flex-wrap gap-3">
                 {socialLinks.map((link) => (
@@ -343,12 +330,110 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section
+        className="relative bg-[#0d0e0c] px-5 py-20 md:px-10 md:py-28 xl:px-16"
+        id="music"
+      >
+        <div className="pointer-events-none absolute right-0 top-0 h-96 w-96 bg-[#31505a]/10 blur-[150px]" />
+        <div className="relative mx-auto max-w-[1312px]">
+          <div className="mb-12 flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
+            <div>
+              <p className="text-[10px] uppercase tracking-[0.22em] text-[#b89b63]">
+                02 · Selected releases
+              </p>
+              <h2 className="mt-5 text-5xl font-light tracking-[-0.06em] md:text-7xl">
+                Songs with{" "}
+                <span className="font-display italic text-[#d7c7aa]">
+                  a soul.
+                </span>
+              </h2>
+            </div>
+            <p className="max-w-xs text-xs leading-6 text-[#77756f]">
+              Two collaborations, two distinct worlds. Select a release to
+              listen on Spotify.
+            </p>
+          </div>
+
+          <div className="grid gap-5 md:grid-cols-2">
+            <a
+              className="group relative overflow-hidden rounded-[1.4rem] border border-[#a37c48]/35 bg-[#1a1814] p-3 transition duration-500 hover:-translate-y-1 hover:border-[#b89b63]"
+              href="https://open.spotify.com/track/2nWamSVYu3weD7SMcC1eST"
+              rel="noreferrer"
+              target="_blank"
+            >
+              <div className="relative aspect-square overflow-hidden rounded-[1rem]">
+                <Image
+                  alt="Kaajal album artwork"
+                  className="object-cover transition duration-700 group-hover:scale-[1.025]"
+                  fill
+                  sizes="(max-width: 768px) 95vw, 48vw"
+                  src="/images/album-kaajal.jpg"
+                  unoptimized
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent" />
+                <span className="absolute bottom-4 right-4 flex size-11 items-center justify-center rounded-full bg-[#1ed760] text-[#08150c] shadow-xl transition group-hover:scale-110">
+                  <Spotify />
+                </span>
+              </div>
+              <div className="flex items-end justify-between gap-5 px-2 pb-3 pt-5">
+                <div>
+                  <h3 className="text-2xl font-medium tracking-[-0.04em]">
+                    Kaajal
+                  </h3>
+                  <p className="mt-1 text-[11px] text-[#77736c]">
+                    Rangreza · Aarav Kaushik · Veeryy
+                  </p>
+                </div>
+                <span className="font-display text-5xl italic text-[#b89b63]/35">
+                  01
+                </span>
+              </div>
+            </a>
+
+            <a
+              className="group relative overflow-hidden rounded-[1.4rem] border border-[#557e92]/45 bg-[#111921] p-3 transition duration-500 hover:-translate-y-1 hover:border-[#6d9bb0]"
+              href="https://open.spotify.com/track/1jsrKOM08jYLHSXkODmFJ4"
+              rel="noreferrer"
+              target="_blank"
+            >
+              <div className="relative aspect-square overflow-hidden rounded-[1rem]">
+                <Image
+                  alt="Saawan album artwork"
+                  className="object-cover transition duration-700 group-hover:scale-[1.025]"
+                  fill
+                  sizes="(max-width: 768px) 95vw, 48vw"
+                  src="/images/album-saawan.jpg"
+                  unoptimized
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent" />
+                <span className="absolute bottom-4 right-4 flex size-11 items-center justify-center rounded-full bg-[#1ed760] text-[#08150c] shadow-xl transition group-hover:scale-110">
+                  <Spotify />
+                </span>
+              </div>
+              <div className="flex items-end justify-between gap-5 px-2 pb-3 pt-5">
+                <div>
+                  <h3 className="text-2xl font-medium tracking-[-0.04em]">
+                    Saawan
+                  </h3>
+                  <p className="mt-1 text-[11px] text-[#788892]">
+                    Rangreza · Aarav Kaushik · Ekum
+                  </p>
+                </div>
+                <span className="font-display text-5xl italic text-[#62869a]/35">
+                  02
+                </span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
       <section className="bg-[#12110e] px-5 py-20 md:px-10 md:py-28 xl:px-16">
         <div className="mx-auto max-w-[1312px]">
           <div className="grid gap-10 lg:grid-cols-[.65fr_1.35fr]">
             <div>
               <p className="text-[10px] uppercase tracking-[0.22em] text-[#b89b63]">
-                02 · The practice
+                03 · The practice
               </p>
               <h2 className="mt-7 font-display text-5xl italic leading-none text-[#d7c7aa] md:text-7xl">
                 Many forms.
@@ -378,7 +463,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section
+      {/* <section
         className="relative bg-[#0d0e0c] px-5 py-20 md:px-10 md:py-28 xl:px-16"
         id="music"
       >
@@ -474,7 +559,7 @@ export default function HomePage() {
             </a>
           </div>
         </div>
-      </section>
+      </section> */}
 
       <section
         className="bg-[#e8e0d2] py-20 text-[#181611] md:py-28"
@@ -536,63 +621,36 @@ export default function HomePage() {
             </h2>
           </div>
           <div className="no-scrollbar flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-4 md:gap-5 md:px-10 xl:px-16">
-            {videos.map((video) =>
-              video.href ? (
-                <a
-                  className="group w-[84vw] max-w-[560px] shrink-0 snap-start"
-                  href={video.href}
-                  key={video.title}
-                  rel="noreferrer"
-                  target="_blank"
-                >
-                  <div className="relative aspect-video overflow-hidden rounded-[1.1rem] bg-[#24211b]">
-                    <Image
-                      alt={video.title}
-                      className="object-cover grayscale-[18%] transition duration-700 group-hover:scale-[1.03] group-hover:grayscale-0"
-                      fill
-                      sizes="(max-width: 768px) 84vw, 560px"
-                      src={video.src}
-                      unoptimized
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-transparent to-transparent" />
-                    <span className="absolute left-1/2 top-1/2 flex size-14 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-[#e8e0d2] text-[#181611] transition group-hover:scale-110">
-                      <Play />
-                    </span>
-                    <div className="absolute inset-x-5 bottom-5">
-                      <p className="text-[9px] uppercase tracking-[0.18em] text-[#c6b99f]">
-                        {video.eyebrow}
-                      </p>
-                      <h3 className="mt-1 text-xl font-light">{video.title}</h3>
-                    </div>
+            {videos.map((video) => (
+              <a
+                className="group w-[84vw] max-w-[560px] shrink-0 snap-start"
+                href={video.href}
+                key={video.href}
+                rel="noreferrer"
+                target="_blank"
+              >
+                <div className="relative aspect-video overflow-hidden rounded-[1.1rem] bg-[#24211b]">
+                  <Image
+                    alt={video.title}
+                    className="object-cover grayscale-[18%] transition duration-700 group-hover:scale-[1.03] group-hover:grayscale-0"
+                    fill
+                    sizes="(max-width: 768px) 84vw, 560px"
+                    src={video.src}
+                    unoptimized
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-transparent to-transparent" />
+                  <span className="absolute left-1/2 top-1/2 flex size-14 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-[#e8e0d2] text-[#181611] transition group-hover:scale-110">
+                    <Play />
+                  </span>
+                  <div className="absolute inset-x-5 bottom-5">
+                    <p className="text-[9px] uppercase tracking-[0.18em] text-[#c6b99f]">
+                      {video.eyebrow}
+                    </p>
+                    <h3 className="mt-1 text-xl font-light">{video.title}</h3>
                   </div>
-                </a>
-              ) : (
-                <figure
-                  className="w-[84vw] max-w-[560px] shrink-0 snap-start"
-                  key={video.title}
-                >
-                  <div className="relative aspect-video overflow-hidden rounded-[1.1rem] bg-[#24211b]">
-                    <video
-                      aria-label={video.title}
-                      className="size-full object-cover"
-                      controls
-                      playsInline
-                      poster={video.poster}
-                      preload="metadata"
-                      src={video.src}
-                    >
-                      Your browser does not support the video tag.
-                    </video>
-                    <div className="pointer-events-none absolute inset-x-5 bottom-14">
-                      <p className="text-[9px] uppercase tracking-[0.18em] text-[#c6b99f]">
-                        {video.eyebrow}
-                      </p>
-                      <h3 className="mt-1 text-xl font-light">{video.title}</h3>
-                    </div>
-                  </div>
-                </figure>
-              ),
-            )}
+                </div>
+              </a>
+            ))}
           </div>
         </div>
       </section>
@@ -652,7 +710,8 @@ export default function HomePage() {
           >
             A<span className="text-[#b89b63]">K</span>
           </a>
-          <p>Vocalist · Musician · Performer</p>
+
+          <p>Developed by @paniankita2001@gmail.com</p>
           <div className="flex gap-5">
             {socialLinks.map((link) => (
               <a
@@ -666,7 +725,7 @@ export default function HomePage() {
               </a>
             ))}
           </div>
-          <p>© {new Date().getFullYear()} Aarav Kaushik</p>
+          <p>© Aarav Kaushik</p>
         </div>
       </footer>
     </main>
